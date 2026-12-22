@@ -10,6 +10,8 @@ export default function Navbar() {
       <Link href="/static">STATIC</Link>
       <Link href="/isr">ISR</Link>
       <Link href="/dynamic">DYNAMIC</Link>
+      <Link href="/userlist">USER LIST</Link>
+      <Link href="/createuser">USER CREATE</Link>
       
     </nav>
   );
