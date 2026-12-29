@@ -1,0 +1,12 @@
+userlisy : Link -->userlist/id
+
+app/(shop)/userlist/[id]/page.tsx --> params id --->
+//component call <Susapase>
+
+components/updateUser /props id --->
+
+useForm({defaultValus:api call... data set.})
+
+
+server:
+api routes: folder based..
