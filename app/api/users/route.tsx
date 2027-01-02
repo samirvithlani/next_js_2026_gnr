@@ -1,6 +1,7 @@
 //localhost:3000/api/users
 
 import { connectDB } from "@/lib/db";
+import { Category } from "@/models/category";
 import { User } from "@/models/user";
 import { NextRequest, NextResponse } from "next/server";
 
@@ -8,6 +9,8 @@ import { NextRequest, NextResponse } from "next/server";
 export async function GET(req: NextRequest) {
   await connectDB();
   const users = await User.find({});
+  //const users = await User.find({}).populate("categoryId") if errro check next line
+  //const users = await User.find({}).populate({path:"categoryId",model:Category})
   return NextResponse.json({
     data: users,
     message: "users api called...",

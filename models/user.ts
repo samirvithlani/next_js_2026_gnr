@@ -15,6 +15,10 @@ const userSchema = new Schema({
     },
     age:{
         type:Number,
+    },
+    categoryId:{
+        type:mongoose.Schema.ObjectId,
+        ref:"category"
     }
 
 })
