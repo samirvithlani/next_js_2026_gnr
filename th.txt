@@ -10,3 +10,23 @@ useForm({defaultValus:api call... data set.})
 
 server:
 api routes: folder based..
+
+
+
+create folder inside api
+
+api/department/route.tsx
+
+GET,POST
+models/department.ts
+
+name:
+
+add few departments in db
+
+create relation bw user model and department model same as node js no change
+
+and while creaitng new user add depaemtn to it,
+
+and while fetching all users populate department also 
+HINT: populate()
